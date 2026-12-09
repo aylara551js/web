@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aylara551js.github.io/web/sitemap.xml
